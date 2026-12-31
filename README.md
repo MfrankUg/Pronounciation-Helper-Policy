@@ -1,15 +1,15 @@
-<p align=" center">
-  <img src="assets/AppLogo.png" alt="Pronunciation Helper" width="100" height="100"/>
+<p align="center">
+  <img src="assets/AppLogo.png" alt="Pronunciation Helper" width="100" height="100" />
 </p>
 
-# Pronunciation Helper  Legal
+# Pronunciation Helper Legal
 
 Official legal documentation for **Pronunciation Helper**, published by **Fralix Mobile Technologies**.
 
 ## Documents
 
 - **Privacy Policy**
-  Explains how Pronunciation Helper handles user information, device permissions, and third-party services.
+  Explains how Pronunciation Helper handles user information, device permissions, and external services.
 - **Terms & Conditions**
   Outlines the terms governing the use of Pronunciation Helper.
 
