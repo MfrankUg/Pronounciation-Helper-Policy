@@ -8,8 +8,10 @@ Official legal documentation for **Pronunciation Helper**, published by **Fralix
 
 ## Documents
 
-- **Privacy Policy**  Explains how Pronunciation Helper handles user information, device permissions, and third-party services.
-- **Terms & Conditions**  Outlines the terms governing the use of Pronunciation Helper.
+- **Privacy Policy**
+  Explains how Pronunciation Helper handles user information, device permissions, and third-party services.
+- **Terms & Conditions**
+  Outlines the terms governing the use of Pronunciation Helper.
 
 ## Support
 
