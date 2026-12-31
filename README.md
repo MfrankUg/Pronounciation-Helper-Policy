@@ -15,7 +15,7 @@ Official legal documentation for **Pronunciation Helper**, published by **Fralix
 
 ## Support
 
-For privacy or legal inquiries regarding Pronunciation Helper, please contact **Fralix Mobile Technologies** through the support channel listed on the policy pages.
+For privacy or legal inquiries regarding Pronunciation Helper, please contact **Fralix Mobile Technologies** at [fralixtvdevs@gmail.com](mailto:fralixtvdevs@gmail.com).
 
 ---
 
