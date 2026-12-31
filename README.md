@@ -1,38 +1,28 @@
-# Pronunciation Helper — Legal & Policy Site
+# Pronunciation Helper — Legal Pages
 
-Official static website hosting the **Privacy Policy** and **Terms & Conditions** for **Pronunciation Helper** (`com.pronunciationhelper.pronunciation_helper`), developed by **Fralix Mobile Technologies**.
+Static website hosting the **Privacy Policy** and **Terms & Conditions** for **Pronunciation Helper**, published by **Fralix Mobile Technologies**.
 
-## Live URLs
+## Pages
 
-Once GitHub Pages is enabled on the `main` branch, the pages are served at:
+- `index.html` — Privacy Policy
+- `terms.html` — Terms & Conditions
+- `styles.css` — Stylesheet
+- `assets/AppLogo.png` — App icon
 
-- **Privacy Policy:** `https://mfrankug.github.io/Pronounciation-Helper-Policy/`
-- **Terms & Conditions:** `https://mfrankug.github.io/Pronounciation-Helper-Policy/terms.html`
+## Publishing
 
-Use the Privacy Policy URL in **Google Play Console → App content → Privacy policy**.
+This site is built as plain static HTML and CSS with no build step required.
 
-## Structure
+To publish with GitHub Pages:
 
-```text
-.
-├── index.html          # Privacy Policy
-├── terms.html          # Terms & Conditions
-├── styles.css          # Editorial responsive stylesheet
-├── assets/
-│   └── AppLogo.png     # Pronunciation Helper app icon
-└── .nojekyll           # Direct static serving on GitHub Pages
-```
+1. Open **Settings → Pages**.
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Choose the `main` branch and `/ (root)` folder, then save.
 
-## Deployment (GitHub Pages)
+## Updating Content
 
-1. Go to **Settings → Pages** in this repository.
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Select branch `main` and folder `/ (root)`, then click **Save**.
+Edit `index.html` or `terms.html`, update the **Last Updated** date at the top of the page, and commit your changes to `main`.
 
-## Updating Policies
+## Copyright
 
-Edit [index.html](index.html) or [terms.html](terms.html), update the **Last Updated** date in the page header, and push to `main`. GitHub Pages automatically rebuilds and publishes the site within 1–2 minutes.
-
-## License
-
-&copy; 2026 Fralix Mobile Technologies. All rights reserved.
+© 2026 Fralix Mobile Technologies. All rights reserved.
