@@ -1,28 +1,20 @@
-# Pronunciation Helper — Legal Pages
+<p align="left">
+  <img src="assets/AppLogo.png" alt="Pronunciation Helper" width="56" height="56" />
+</p>
 
-Static website hosting the **Privacy Policy** and **Terms & Conditions** for **Pronunciation Helper**, published by **Fralix Mobile Technologies**.
+# Pronunciation Helper — Legal
 
-## Pages
+Official legal documentation for **Pronunciation Helper**, published by **Fralix Mobile Technologies**.
 
-- `index.html` — Privacy Policy
-- `terms.html` — Terms & Conditions
-- `styles.css` — Stylesheet
-- `assets/AppLogo.png` — App icon
+## Documents
 
-## Publishing
+- **Privacy Policy** — Explains how Pronunciation Helper handles user information, device permissions, and third-party services.
+- **Terms & Conditions** — Outlines the terms governing the use of Pronunciation Helper.
 
-This site is built as plain static HTML and CSS with no build step required.
+## Support
 
-To publish with GitHub Pages:
+For privacy or legal inquiries regarding Pronunciation Helper, please contact **Fralix Mobile Technologies** through the support channel listed on the policy pages.
 
-1. Open **Settings → Pages**.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose the `main` branch and `/ (root)` folder, then save.
-
-## Updating Content
-
-Edit `index.html` or `terms.html`, update the **Last Updated** date at the top of the page, and commit your changes to `main`.
-
-## Copyright
+---
 
 © 2026 Fralix Mobile Technologies. All rights reserved.
