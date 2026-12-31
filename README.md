@@ -1,33 +1,38 @@
-<div align="center">
-  <img src="assets/AppLogo.png" alt="Pronunciation Helper Logo" width="72" height="72" />
+# Pronunciation Helper — Legal & Policy Site
 
-  <h1>Pronunciation Helper — Privacy Policy</h1>
-  <p><strong>Speak · Learn · Improve</strong></p>
-  <p>Official static privacy policy website for <strong>Pronunciation Helper</strong> (<code>com.pronunciationhelper.pronunciation_helper</code>) by <strong>Fralix Mobile Technologies</strong>, designed for Google Play Console compliance.</p>
-</div>
+Official static website hosting the **Privacy Policy** and **Terms & Conditions** for **Pronunciation Helper** (`com.pronunciationhelper.pronunciation_helper`), developed by **Fralix Mobile Technologies**.
 
----
+## Live URLs
 
-## Live URL (GitHub Pages)
+Once GitHub Pages is enabled on the `main` branch, the pages are served at:
 
-Once GitHub Pages is enabled on the `main` branch, the policy is hosted at:
+- **Privacy Policy:** `https://mfrankug.github.io/Pronounciation-Helper-Policy/`
+- **Terms & Conditions:** `https://mfrankug.github.io/Pronounciation-Helper-Policy/terms.html`
+
+Use the Privacy Policy URL in **Google Play Console → App content → Privacy policy**.
+
+## Structure
 
 ```text
-https://mfrankug.github.io/Pronounciation-Helper-Policy/
+.
+├── index.html          # Privacy Policy
+├── terms.html          # Terms & Conditions
+├── styles.css          # Editorial responsive stylesheet
+├── assets/
+│   └── AppLogo.png     # Pronunciation Helper app icon
+└── .nojekyll           # Direct static serving on GitHub Pages
 ```
 
-Use this URL in **Google Play Console → App content → Privacy policy**.
+## Deployment (GitHub Pages)
 
-## Enabling GitHub Pages
+1. Go to **Settings → Pages** in this repository.
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+3. Select branch `main` and folder `/ (root)`, then click **Save**.
 
-1. Open [Repository Settings → Pages](https://github.com/MfrankUg/Pronounciation-Helper-Policy/settings/pages).
-2. Under **Build and deployment → Source**, select **Deploy from a branch**.
-3. Choose branch `main` and folder `/ (root)`, then click **Save**.
-4. Wait ~1–2 minutes for GitHub Pages to publish the site.
+## Updating Policies
 
-## Repository Contents
+Edit [index.html](index.html) or [terms.html](terms.html), update the **Last Updated** date in the page header, and push to `main`. GitHub Pages automatically rebuilds and publishes the site within 1–2 minutes.
 
-- `index.html` — Play Store–compliant Privacy Policy with Android Permissions & Data Safety tables
-- `styles.css` — Brand-matched styling derived from the app's `AppColors` theme (light, dark, high-contrast, reduced-motion, and print modes)
-- `assets/AppLogo.png` — Official Pronunciation Helper app icon
-- `.nojekyll` — Serves static files directly on GitHub Pages
+## License
+
+&copy; 2026 Fralix Mobile Technologies. All rights reserved.
