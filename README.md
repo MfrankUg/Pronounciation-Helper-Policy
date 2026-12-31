@@ -1,5 +1,5 @@
 <p align=" center">
-  <img src="assets/AppLogo.png" alt="Pronunciation Helper" width="56" height="56"/>
+  <img src="assets/AppLogo.png" alt="Pronunciation Helper" width="100" height="100"/>
 </p>
 
 # Pronunciation Helper  Legal
